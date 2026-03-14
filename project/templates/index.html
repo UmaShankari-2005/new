@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row align-items-center mt-5">
+    <div class="col-md-6">
+        <h1 class="display-4 fw-bold mb-4" style="color: var(--primary-dark);">Preventive Health Reminder & Risk Tracker</h1>
+        <p class="lead mb-4">Empowering you to take control of your health according to SDG 3. Track your vitals, visualize your health risks, and stay on top of your medical checkups with our AI-powered platform.</p>
+        <a href="{{ url_for('register') }}" class="btn btn-primary-custom btn-lg me-2">Get Started</a>
+        <a href="{{ url_for('login') }}" class="btn btn-outline-success btn-lg">Login</a>
+    </div>
+    <div class="col-md-6 text-center">
+        <!-- Placeholder for a medical illustration. For demo, we just use a styled div -->
+        <div class="p-5" style="background: var(--primary-light); border-radius: 50%; width: 400px; height: 400px; margin: auto; display: flex; align-items: center; justify-content: center; color: white;">
+            <i class="fas fa-stethoscope fa-10x"></i>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-5 text-center">
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 p-4">
+            <i class="fas fa-heartbeat fa-3x mb-3 text-success"></i>
+            <h4>Risk Prediction</h4>
+            <p>Our ML models analyze your vitals to predict your risk for diabetes, heart disease, and obesity.</p>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 p-4">
+            <i class="fas fa-bell fa-3x mb-3 text-warning"></i>
+            <h4>Smart Reminders</h4>
+            <p>Never miss a checkup. We'll automatically schedule regular checkups for blood tests, dental, and eyes.</p>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 p-4">
+            <i class="fas fa-chart-line fa-3x mb-3 text-primary"></i>
+            <h4>Health Dashboard</h4>
+            <p>Visualize your progress over time with interactive charts tracking your BMI, risk scores, and history.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

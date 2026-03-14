@@ -1,0 +1,185 @@
+:root {
+    --primary-color: #2e7d32;
+    --primary-light: #60ad5e;
+    --primary-dark: #005005;
+    --secondary-color: #f1f8e9;
+    --text-dark: #333333;
+    --text-light: #ffffff;
+    --bg-color: #e8f5e9;
+    --risk-low: #4caf50;
+    --risk-medium: #ff9800;
+    --risk-high: #f44336;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+}
+
+/* Navbar Theme */
+.navbar-custom {
+    background-color: var(--primary-color) !important;
+}
+
+.navbar-custom .navbar-brand, 
+.navbar-custom .nav-link {
+    color: var(--text-light) !important;
+}
+
+.navbar-custom .nav-link:hover {
+    color: #e0f2f1 !important;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background-color: var(--primary-light);
+    color: var(--text-light);
+    border-top-left-radius: 12px !important;
+    border-top-right-radius: 12px !important;
+}
+
+/* Forms and Buttons */
+.btn-primary-custom {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--primary-dark);
+    color: white;
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+/* Dashboard Badges */
+.badge-low {
+    background-color: var(--risk-low);
+    color: white;
+    font-size: 1.1em;
+    padding: 8px;
+}
+.badge-medium {
+    background-color: var(--risk-medium);
+    color: white;
+    font-size: 1.1em;
+    padding: 8px;
+}
+.badge-high {
+    background-color: var(--risk-high);
+    color: white;
+    font-size: 1.1em;
+    padding: 8px;
+}
+
+/* Chatbot Widget */
+#chatbot-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 350px;
+    max-height: 500px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    display: none;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+#chatbot-header {
+    background: var(--primary-color);
+    color: white;
+    padding: 15px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#chatbot-messages {
+    padding: 15px;
+    flex-grow: 1;
+    overflow-y: auto;
+    height: 300px;
+    background: #fafafa;
+}
+
+#chatbot-input-area {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+}
+
+#chatbot-input {
+    flex-grow: 1;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 8px 15px;
+    outline: none;
+}
+
+#chatbot-send {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+#chatbot-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    cursor: pointer;
+    z-index: 999;
+}
+
+.message {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 15px;
+    max-width: 80%;
+}
+
+.bot-msg {
+    background: #e0e0e0;
+    align-self: flex-start;
+}
+
+.user-msg {
+    background: var(--primary-light);
+    color: white;
+    align-self: flex-end;
+    margin-left: auto;
+}

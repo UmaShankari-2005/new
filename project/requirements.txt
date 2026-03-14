@@ -1,0 +1,11 @@
+Flask
+pandas
+numpy
+openpyxl
+scikit-learn
+matplotlib
+plotly
+flask-login
+flask-session
+python-dotenv
+joblib
