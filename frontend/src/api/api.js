@@ -1,8 +1,7 @@
 import axios from 'axios';
 
-// To use this locally with your dev server, comment out the Render URL and use localhost
-// const API_URL = 'http://localhost:5000';
-const API_URL = 'https://health-tracker-api.onrender.com';
+// Live Vercel Backend URL
+const API_URL = 'https://backend-ten-lac-44.vercel.app';
 
 export const predictHealth = async (data) => {
   try {
